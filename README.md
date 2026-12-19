@@ -315,7 +315,7 @@ The backend starts at `http://localhost:8080`. I test the APIs with Postman.
 
 ## About me
 
-I am Darshika, a Java Full Stack developer who likes working on the backend. This project is my attempt to build something that a real shop can actually use.
+I am Darshika, a Full Stack developer (Aspiring) who likes working on the backend. This project is my attempt to build something that a real shop can actually use.
 
 - GitHub: [Darshikatehare](https://github.com/Darshikatehare)
 - LinkedIn: [darshika-tehare](https://www.linkedin.com/in/darshika-tehare/)
