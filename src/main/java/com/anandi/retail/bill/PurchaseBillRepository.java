@@ -7,5 +7,5 @@ import org.springframework.data.jpa.repository.JpaRepository;
 public interface PurchaseBillRepository extends JpaRepository<PurchaseBill, Long>{
 
 	
-	List<PurchaseBill> findBySupplierIdOrderByBillDateAsc(Long supplierId);
+	List<PurchaseBill> findBySupplierIdAndStatusOrderByBillDateAsc(Long supplierId);
 }

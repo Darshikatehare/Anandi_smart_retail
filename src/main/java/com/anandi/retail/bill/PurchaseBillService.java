@@ -32,7 +32,7 @@ this.supplierService = supplierService;
 	    
 	    public List<PurchaseBill> getBills(Long supplierId) {
 	        supplierService.getSupplierById(supplierId); // galat ID par 404
-	        return billRepository.findBySupplierIdOrderByBillDateAsc(supplierId);
+	        return billRepository.findBySupplierIdAndStatusOrderByBillDateAsc(supplierId);
 	    }
 
 }
