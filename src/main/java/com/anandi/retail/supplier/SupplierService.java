@@ -18,8 +18,9 @@ public class SupplierService {
             return supplierRepository.findAll();
         }
 
-        public Optional<Supplier> getSupplierById(Long id) {
-            return supplierRepository.findById(id);
+        public Supplier getSupplierById(Long id) {
+            return supplierRepository.findById(id)
+                    .orElseThrow(() -> new ResourceNotFoundException("Supplier not found: " + id));
         }
 
         public void deleteSupplier(Long id) {

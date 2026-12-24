@@ -35,8 +35,7 @@ public class SupplierController {
 	@GetMapping("/{id}")
 	public Supplier getSupplierById(@PathVariable Long id) {
 		
-	    return supplierService.getSupplierById(id)
-	            .orElseThrow(() -> new ResourceNotFoundException("Supplier not found with ID: "+id));
+	    return supplierService.getSupplierById(id);
 	}
 	
 	@PostMapping
