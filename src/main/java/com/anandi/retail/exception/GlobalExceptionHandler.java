@@ -13,6 +13,11 @@ import com.anandi.retail.supplier.ResourceNotFoundException;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {
+	
+	@ExceptionHandler(IllegalArgumentException.class)
+	public ResponseEntity<String> handleBadRequest(IllegalArgumentException ex) {
+	    return ResponseEntity.badRequest().body(ex.getMessage());
+	}
 
     @ExceptionHandler(ResourceNotFoundException.class)
     public ResponseEntity<String> handleResourceNotFound(ResourceNotFoundException ex) {
